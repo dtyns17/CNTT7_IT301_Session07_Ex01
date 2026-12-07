@@ -10,7 +10,6 @@ class Playlist:
         self.tail = None
 
     def add_last(self, code):
-        # Thêm một bài hát vào cuối danh sách liên kết.
         node = Node(code)
         if self.head is None:
             self.head = node
@@ -44,7 +43,6 @@ class Playlist:
         return None
 
     def to_text(self):
-        # Chuyển danh sách thành chuỗi, không làm thay đổi danh sách.
         parts = []
         current = self.head
 
